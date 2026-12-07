@@ -2,7 +2,7 @@
 
 This project investigates how accurately customer satisfaction can be predicted from written online reviews, with a focus on identifying dissatisfied customers.
 
-The research uses Fashion Nova customer reviews and compares different text representations (Bag of Words, TF-IDF and Sentence Transformer embeddings) and machine learning models. VADER is used as a baseline for comparison.
+The research uses Fashion Nova customer reviews and compares text representations Bag of Words, TF-IDF and Sentence Transformer embeddings, and machine learning models. VADER is used as a baseline for comparison.
 
 ## Repository structure
 
