@@ -20,10 +20,3 @@ The repository contains datasets used for this research and Jupyter notebooks wi
 - `Vader.ipynb` – VADER baseline evaluation.
 - `requirements.txt` – Required Python packages.
 
-## Installation
-
-Install the required Python packages:
-
-```bash
-pip install -r requirements.txt
-```
